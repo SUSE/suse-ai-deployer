@@ -1,7 +1,7 @@
 apiVersion: v0
 kind: ImagesLock
 metadata:
-  generatedAt: "2026-09-11T17:05:34.158373379Z"
+  generatedAt: "2027-01-02T02:07:07.894026138Z"
   generatedBy: SUSE LLC
 chart:
   name: suse-ai-deployer
@@ -9,52 +9,52 @@ chart:
   appVersion: 1.2.3
 images:
   - name: apache-kafka
-    image: dp.apps.rancher.io/containers/apache-kafka:4.3.1-4.17
+    image: dp.apps.rancher.io/containers/apache-kafka:4.4.0-6.1
     chart: apache-kafka
     digests:
-      - digest: sha256:663f376b057fe35e33941b31d83233a9a2e7b964203cb5d8b87fe6ebe0af1de8
+      - digest: sha256:26969727a21546798709cef7ecde6d13d8f771ad6500a8a28a320e22e556c9ae
         arch: linux/amd64
-      - digest: sha256:d05bd708e2af1ac27152cd5baf9c0d97c2fd276c82d0f0d392623a1329652f0d
+      - digest: sha256:6658e586f06bc9f230cd626481cbec6766b4a489542954c8ca3d0c014a9e16e2
         arch: linux/arm64
   - name: bci-busybox
-    image: dp.apps.rancher.io/containers/bci-busybox:15.7-25.25
+    image: dp.apps.rancher.io/containers/bci-busybox:15.7-27.19
     chart: apache-kafka
     digests:
-      - digest: sha256:34a5ab774c34cd0578327af0e431ab3a46ada6582cbe9f0277489691115145f2
+      - digest: sha256:621f976fb15e870b6297cb7597210a6c453a145c481a231fd1324a03495e8c87
         arch: linux/amd64
-      - digest: sha256:52aa2be4db9645bb1194e527b1bfdfcda639a2c91d15151c166b35bc5bcf0737
+      - digest: sha256:68c87220134522e480bbe643b973d2afcccf9ad5641688be590618b674b5870e
         arch: linux/arm64
   - name: apache-tika
-    image: dp.apps.rancher.io/containers/apache-tika:3.2.2-7.8
+    image: dp.apps.rancher.io/containers/apache-tika:4.3.0-7.1
     chart: apache-tika
     digests:
-      - digest: sha256:be6ee075719be9916a410f36f29589b0539843a22f5b06247ca393c3ef31d272
+      - digest: sha256:babafa512ca6469e8c823a0676da674c518432dd22203354ccad2009699d9b50
         arch: linux/amd64
-      - digest: sha256:c07beef975d0d58611427ed25cc5b6e5a4c0318f9016a2f88eb60e2a8c7b9bfe
+      - digest: sha256:7351e2923d45439bde2e0c0594c3911b4bacc113d27c6d097527e9f617fc1192
         arch: linux/arm64
   - name: bci-busybox
-    image: dp.apps.rancher.io/containers/bci-busybox:15.7-25.25
+    image: dp.apps.rancher.io/containers/bci-busybox:15.7-27.19
     chart: etcd
     digests:
-      - digest: sha256:34a5ab774c34cd0578327af0e431ab3a46ada6582cbe9f0277489691115145f2
+      - digest: sha256:621f976fb15e870b6297cb7597210a6c453a145c481a231fd1324a03495e8c87
         arch: linux/amd64
-      - digest: sha256:52aa2be4db9645bb1194e527b1bfdfcda639a2c91d15151c166b35bc5bcf0737
+      - digest: sha256:68c87220134522e480bbe643b973d2afcccf9ad5641688be590618b674b5870e
         arch: linux/arm64
   - name: etcd
-    image: dp.apps.rancher.io/containers/etcd:3.7.1-1.8
+    image: dp.apps.rancher.io/containers/etcd:3.7.5-11.1
     chart: etcd
     digests:
-      - digest: sha256:38c1fbdbae0c86b5cfcd2381d1ffea07984d5de4d7fbf3cff1f1003c2d89f3a6
+      - digest: sha256:903e73e7cb0e1b02f15c4072fade94e1f24c72bbee87609ffd783458f5806094
         arch: linux/amd64
-      - digest: sha256:a008b1482c43db348f4e0768bcd806c2d819ddb548621c7e971b47ae4063f357
+      - digest: sha256:5b5f5d470d6f5262e16c822ed9bbc9b80ae13eb85fa0ab7453cf24fa6dfe9b98
         arch: linux/arm64
   - name: heaptrack
-    image: dp.apps.rancher.io/containers/heaptrack:1.3.0-10.2
+    image: dp.apps.rancher.io/containers/heaptrack:1.3.0-20.1
     chart: milvus
     digests:
-      - digest: sha256:208a2fe78690fcca478bab27f137f974458a48e96f3801aa0f3cc2af32942f47
+      - digest: sha256:eea262dd78b00e78dc4808713755725ac5ced54830b8a657e15e08a450aa28d7
         arch: linux/amd64
-      - digest: sha256:a4e9ceebe9f8d335a1a617ea52df86811f2cf732758baafc55b06ea5a936c4c7
+      - digest: sha256:0743115ebe07416a6315756f54cd53d04cf779f24eb70a9791807d625c5e0d2f
         arch: linux/arm64
   - name: milvus
     image: dp.apps.rancher.io/containers/milvus:2.6.21-11.24
@@ -65,92 +65,60 @@ images:
       - digest: sha256:26dda9e5249f686a1625309fdff92414eb4fab5abcd03288df0d94661ec62c0b
         arch: linux/arm64
   - name: mc
-    image: dp.apps.rancher.io/containers/mc:0.20250813.083541-17.7
+    image: dp.apps.rancher.io/containers/mc:0.20250813.083541-27.1
     chart: minio
     digests:
-      - digest: sha256:8af789fb66973a57866145b2cbdc8a218b2d7be6c96c34510818006f30a7540c
+      - digest: sha256:e0f637ea8e95ef8af8e50d7881ff95691c8ff3f0fc78deaac6db57cadadf429a
         arch: linux/amd64
-      - digest: sha256:16625af335d9f33e97824df77053bcc4ac73a50717f1ce5874de821245a88b12
+      - digest: sha256:53e6bd76159a5cbe6f118407e0063148c6f07c6f54f7517a36c04809a517c3e1
         arch: linux/arm64
   - name: minio
-    image: dp.apps.rancher.io/containers/minio:0.20251015.172955-17.7
+    image: dp.apps.rancher.io/containers/minio:0.20251015.172955-27.1
     chart: minio
     digests:
-      - digest: sha256:e431380d6579d6cc8da86b105a9e6c3051ed1331c4a5a6ab255f22aea1eb9eee
+      - digest: sha256:bf2d40c3d4668fcdccd8c087f1ea23cade869fc0ab5ff72ea70ebbd474de66f4
         arch: linux/amd64
-      - digest: sha256:3837a8d32ff9f4270568168a0f33755926ec0188ab6b53a2900dd14aa811d7ca
+      - digest: sha256:96147c555fba221b3c4939b46abef4d408a9623696ac438732ae87bc312b90cd
         arch: linux/arm64
-  - name: bci-busybox
-    image: dp.apps.rancher.io/containers/bci-busybox:15.7-25.5
+  - name: ollama-nvidia
+    image: dp.apps.rancher.io/containers/ollama:0.40.26-nvidia-9.1
     chart: ollama
     digests:
-      - digest: sha256:8e04dd9044a94c572411fb63f405f3c2a597ab2a03bdc7cec8b4fa7375f57f16
+      - digest: sha256:0d7a6882857cd18ce92008c52e63d016c820abbe3c5f82cf97cfc07790c6af6c
         arch: linux/amd64
-      - digest: sha256:c2a77f4b4d32c2247a21ea81e6697e032ff7d3e70954cd6ba05448fbb875d4ab
-        arch: linux/arm64
-  - name: bci-busybox
-    image: dp.apps.rancher.io/containers/bci-busybox:15.7-19.10
-    chart: ollama
-    digests:
-      - digest: sha256:4314d397acbe5cdba88181b8b61c5747550f610bcca92a2ec994b0cdb7943f89
-        arch: linux/amd64
-      - digest: sha256:a036d331a06462978aa8de1a9220d20948a63c070b70471228e1396946d548e4
-        arch: linux/arm64
-  - name: ollama
-    image: dp.apps.rancher.io/containers/ollama:0.32.14-11.78
-    chart: ollama
-    digests:
-      - digest: sha256:eba9b8b338cd60bd3880881c2242d5c04988c681687168952e2b222fc7a66131
-        arch: linux/amd64
-      - digest: sha256:0edb6691843b7a5f709a84564136f6c19ce1507a9d9ace7349972f974fcaeb4f
-        arch: linux/arm64
-  - name: ollama
-    image: dp.apps.rancher.io/containers/ollama:0.12.9-11.15
-    chart: ollama
-    digests:
-      - digest: sha256:7c18bdb1f372cd91a3726e4f10588c881d2fdb3cdb8297ea6ce874aaa2cdb110
-        arch: linux/amd64
-      - digest: sha256:d7ec9a475d6f5ee2972c9cdd1b7c8645063fa17d9b6780fabce8dc8e8f439801
+      - digest: sha256:01507d3938dd6829228f32cd7e29e3405fe349f20fdc0434a33208a6edcf497d
         arch: linux/arm64
   - name: open-webui
-    image: dp.apps.rancher.io/containers/open-webui:0.6.41-14.20
+    image: dp.apps.rancher.io/containers/open-webui:0.14.3-nvidia-10.1
     chart: open-webui
     digests:
-      - digest: sha256:fcda30f63d70c5fc50d26bf09927fb4829eceab0c19675ed92863d5b27995eea
+      - digest: sha256:df9dab67395d391385e440bc97c5e176f58a7059487dd0005f4dd7ba1e27b7b5
         arch: linux/amd64
-      - digest: sha256:f3660dca5fb941ab00ed4fe209a623a8cffd59580c6349021cce38b24904f5ce
+      - digest: sha256:9e8bbac17f3d33e7f1664a54dbb52f7c62e3170663b684420a032b0ce0b637d5
         arch: linux/arm64
   - name: redis
-    image: dp.apps.rancher.io/containers/redis:8.4.0-2.1
+    image: dp.apps.rancher.io/containers/redis:8.10.5-7.1
     chart: open-webui
     digests:
-      - digest: sha256:2363993d9008cafa073a0cc75784356c97630db823699209c2d436177f7336fd
+      - digest: sha256:303da9dc1c239870929fcaf38df5ec099e518c50374f2fac02e7257d811be043
         arch: linux/amd64
-      - digest: sha256:42f4458f2e298402467e96a7846da1e80c71aa4ec7f50420396461c38c7e4a59
+      - digest: sha256:bd1727c9fa850b36ea86beda5da45b34af93ea0e46551d727b48e626bb949b3c
         arch: linux/arm64
   - name: open-webui-mcpo
-    image: dp.apps.rancher.io/containers/open-webui-mcpo:0.0.17-2.18
+    image: dp.apps.rancher.io/containers/open-webui-mcpo:0.0.20-8.1
     chart: open-webui-mcpo
     digests:
-      - digest: sha256:0b72afc4d8bab97584b6a76302e1fb0fac0afa233a718e8ee81d31b278b7b343
+      - digest: sha256:11a353f44fda49643e7386eb95952547c1773714889dd712a50768267f3ea25a
         arch: linux/amd64
-      - digest: sha256:50d388a8dd0e2978a900312a62896273ced3fd451f1795b8b60a5445a8aad8d5
-        arch: linux/arm64
-  - name: open-webui-pipelines
-    image: dp.apps.rancher.io/containers/open-webui-pipelines:0.20250819.030501-8.19
-    chart: open-webui-pipelines
-    digests:
-      - digest: sha256:e3e59e0a8df66062867d7964ee4ee40b96e54284f988b5aa8019b8829f5f2acd
-        arch: linux/amd64
-      - digest: sha256:54581843dcf5c0f96bb96687ce8b92dfd7498e0a2aeebddcc72e0df3c40fa0e5
+      - digest: sha256:835f7a9d244f7a98266481b2dae5efeb9871027c72619eb40f8634aa1955bf76
         arch: linux/arm64
   - name: pytorch-nvidia
-    image: dp.apps.rancher.io/containers/pytorch:2.10.0-nvidia-2.2
+    image: dp.apps.rancher.io/containers/pytorch:2.16.0-nvidia-12.1
     chart: pytorch
     digests:
-      - digest: sha256:9e209a98ddef3230d8a851429f441fb5fdfaeb7755c288053e29b7b20ad25c6c
+      - digest: sha256:57a4c2649fa8114f80aef678aee4272d0a5e1bee2c7d55c34586e7e7c85e0233
         arch: linux/amd64
-      - digest: sha256:eccf2fe60f50e7d56e4af2b869f9fa8aa9f65fef18bd79842b95be6bc698256f
+      - digest: sha256:a7214ac41d1c0b610f81e35673ba9eb49d8e46b3364480e836b8c0aab37c877a
         arch: linux/arm64
   - name: bci-busybox
     image: dp.apps.rancher.io/containers/bci-busybox:15.7-19.10
